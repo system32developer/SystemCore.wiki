@@ -1,3 +1,5 @@
+> Make sure to install the [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) placeholders that you need, using `/papi ecloud download Player`(Player is the placeholder expansion on that examples) and `/papi reload`
+
 # Condition
 A simple expression with a supported operator. Supported operators: `==`, `!=`, `<`, `<=`, `>`, `>=`
 ```yml
