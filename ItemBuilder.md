@@ -55,7 +55,7 @@ You can define a skull using:
 
 # Example: Base64 texture
 ```yml
-skullTexture: "base:eyJ0ZXh0dXJlcyI6ey..."
+skullTexture: "eyJ0ZXh0dXJlcyI6ey..."
 ```
 
 # Example: Texture
@@ -64,5 +64,5 @@ skullTexture: "4347fed1c5f8f91c90e56e7a0a0744b7dc8c4850f745d6faa017a69b43b05421"
 ```
 # Example: Player owner
 ```yml
-skullTexture: "owner:Notch"
+skullTexture: "Notch"
 ```
