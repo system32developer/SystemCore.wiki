@@ -60,7 +60,7 @@ skullTexture: "base:eyJ0ZXh0dXJlcyI6ey..."
 
 # Example: Texture
 ```yml
-skullTexture: "4347fed1c5f8f91c90e56e7a0a0744b7dc8c4850f745d6faa017a69b43b05421" //(example here: https://minecraft-heads.com/custom-heads/head/122695-sunset-tropical-drink)
+skullTexture: "4347fed1c5f8f91c90e56e7a0a0744b7dc8c4850f745d6faa017a69b43b05421" // example here: https://minecraft-heads.com/custom-heads/head/122695-sunset-tropical-drink
 ```
 # Example: Player owner
 ```yml
