@@ -48,7 +48,7 @@ customModelData: 12345
 ```
 
 # Actions
-Sets actions for the item (only works if the plugin supports it, for more info ask your developer)
+Sets [actions ](https://github.com/system32developer/SystemCore/wiki/Actions)for the item (only works if the plugin supports it, for more info ask your developer)
 ```yml
 actions: 
   - '[DISPATCH] give %player% diamond 1'
