@@ -47,6 +47,13 @@ Sets custom model data for resource pack integration (default: 0)
 customModelData: 12345
 ```
 
+# Actions
+Sets actions for the item (only works if the plugin supports it, for more info ask your developer)
+```yml
+actions: 
+  - '[DISPATCH] give %player% diamond 1'
+```
+
 # Skull Texture (only for PLAYER_HEAD items)
 You can define a skull using:
 1) `base:Base64Texture`
