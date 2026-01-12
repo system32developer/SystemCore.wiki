@@ -22,7 +22,7 @@ This action will send a message to the player only
 - '[MESSAGE] <green>%player% <gray>this is a message for you!'
 ```
 
-# Message Ti
+# Message To
 This action will send a message to a specific player
 ```yml
 - '[MESSAGE-TO] System32 <green>Hey dude!'
