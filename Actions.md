@@ -22,6 +22,12 @@ This action will send a message to the player only
 - '[MESSAGE] <green>%player% <gray>this is a message for you!'
 ```
 
+# Message Ti
+This action will send a message to a specific player
+```yml
+- '[MESSAGE-TO] System32 <green>Hey dude!'
+```
+
 # Title
 This action will send a title to the player the arguments are separated by ; the first one is the title the second one is the subtitle, the third one is fadeIn the fourth one is stay and the last is the fadeOut
 ```yml
