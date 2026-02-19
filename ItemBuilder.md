@@ -6,7 +6,7 @@ amount: 16
 
 # Material
 The material type of the item (default: STONE)
-Use Bukkit Materials: [Material List](https://jd.papermc.io/paper/1.21.11/org/bukkit/Material.html)
+Use [Bukkit Materials](https://jd.papermc.io/paper/1.21.11/org/bukkit/Material.html): 
 ```yml
 material: DIAMOND_SWORD
 ```
