@@ -21,7 +21,7 @@ For `mysql`, you do not need to manually specify connection details such as the 
 | `isAutoCommit` | `false` | Enables or disables auto-commit. |
 | `transactionIsolation` | `TRANSACTION_REPEATABLE_READ` | Transaction isolation level. |
 
-### `transactionIsolation`
+### `Transaction Isolation options`
 
 Controls the transaction isolation level used by the database connection.
 
